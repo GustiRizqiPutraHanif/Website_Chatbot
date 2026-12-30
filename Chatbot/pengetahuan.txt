@@ -1,0 +1,32 @@
+Tips menabung: sisihkan tabungan di awal, segera setelah menerima pemasukan. Mulai dari 10 persen, lalu naikkan bertahap.
+ 
+Tips dana darurat: kumpulkan dana darurat sebesar 3 sampai 6 kali pengeluaran bulanan dan simpan terpisah dari uang belanja.
+ 
+Tips target tabungan: tentukan jumlah dan tenggat, lalu bagi kekurangannya dengan sisa bulan untuk mendapat setoran per bulan.
+ 
+Tips hemat belanja: buat daftar belanja, tetapkan batas anggaran, dan tunda pembelian yang tidak mendesak selama satu hari.
+ 
+Tips hemat listrik dan transportasi: matikan alat yang tidak dipakai, gunakan lampu hemat energi, dan gabungkan beberapa keperluan dalam satu perjalanan.
+ 
+Tips mengatur anggaran: dahulukan kebutuhan pokok, cicilan, dan pendidikan, kemudian tabungan, baru keinginan.
+ 
+Fitur FinFamily: mencatat pemasukan dan pengeluaran, mengubah dan menghapus transaksi, mengecek anggaran, tabungan tujuan, jatah anak, dan kondisi kebutuhan keluarga.
+ 
+Cara mencatat: ketik misalnya "catat beli beras 75 ribu" atau "catat gaji 4 juta", lalu balas "simpan" untuk menyimpan atau "batal" untuk membatalkan.
+ 
+FAQ (contoh): setiap pengguna dapat bertanya 20 kali per hari dan batasnya diatur ulang pukul 00.00.
+ 
+FAQ (contoh): asisten membutuhkan koneksi internet. Anak dapat memakai asisten hanya untuk melihat jatahnya sendiri.
+ 
+Tentang FinFamily: FinFamily adalah aplikasi keuangan keluarga untuk mencatat pengeluaran, mengatur batas belanja, dan menyiapkan rencana bersama. FinFamily merupakan proyek capstone karya Muhammad Ilyas, Muhammad Asfa Rizanta, Gusti Rizqi Putra Hanif, dan Fauzy Aditya Maki.
+ 
+Fitur aplikasi FinFamily: Ada enam fitur: Catat Transaksi (Primer, Sekunder, Tersier), Batas Belanja (Aman, Waspada, Merah, Melebihi, beserta pengingat), Hasil & Analisis, Plan Masa Depan, Ruang Keluarga, dan Pemasukan Tambahan.
+ 
+Cara daftar dan mulai memakai FinFamily: Mulai dalam empat langkah: daftar akun, isi pengaturan keuangan, undang keluarga (opsional), lalu catat dan pantau. FinFamily juga bisa dipakai sendiri.
+ 
+Ruang Keluarga dan peran anggota: Anggota diundang lewat kode. Kepala Keluarga punya akses penuh, mengundang anggota, dan mengatur jatah. Pasangan bisa mencatat transaksi, melihat laporan, dan mengatur Plan. Anak melihat jatah dan transaksi pribadinya.
+ 
+Unduh dan biaya FinFamily: FinFamily segera hadir di Google Play. Informasi soal biaya belum tersedia.
+ 
+Hapus akun FinFamily: Buka halaman Hapus Akun di website untuk melihat langkahnya: ajukan dengan email akun, verifikasi kepemilikan, lalu tunggu diproses. Pengiriman form saat ini belum aktif, dan lama prosesnya belum ditetapkan.
+ 

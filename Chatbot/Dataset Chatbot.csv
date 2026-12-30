@@ -1,0 +1,757 @@
+﻿kalimat,intent,split
+halo finfamily,sapaan,train
+hai asisten,sapaan,train
+assalamualaikum,sapaan,train
+selamat pagi,sapaan,train
+selamat malam,sapaan,train
+"halo, bisa bantu saya?",sapaan,train
+"hai, aku mau tanya",sapaan,train
+permisi asisten finfamily,sapaan,train
+halo kak,sapaan,train
+selamat siang,sapaan,train
+"pagi, asisten",sapaan,train
+hai finfamily,sapaan,train
+"assalamualaikum, min",sapaan,train
+halo saya ingin bertanya,sapaan,train
+apa kabar asisten,sapaan,train
+"halo, aku kembali",sapaan,train
+selamat sore,sapaan,train
+"hai, ada yang bisa dibantu?",sapaan,train
+"permisi, saya mau konsultasi",sapaan,train
+halo fin,sapaan,train
+apa saja yang bisa kamu bantu,bantuan,train
+fitur apa yang tersedia di asisten,bantuan,train
+bagaimana cara menggunakan chatbot ini,bantuan,train
+bisa bantu apa saja,bantuan,train
+contoh pertanyaan apa yang bisa saya ajukan,bantuan,train
+apa fungsi asisten finfamily,bantuan,train
+bagaimana cara mencatat transaksi lewat chat,bantuan,train
+apakah asisten bisa membantu mengatur anggaran,bantuan,train
+bisakah saya bertanya tentang tabungan,bantuan,train
+cara menggunakan asisten keuangan,bantuan,train
+bantu saya memahami menu asisten,bantuan,train
+apa saja topik yang bisa ditanyakan,bantuan,train
+apa yang bisa kamu lakukan untuk keluarga saya,bantuan,train
+tolong jelaskan cara kerja asisten ini,bantuan,train
+asisten ini bisa dipakai untuk apa,bantuan,train
+beri contoh perintah yang bisa dipakai,bantuan,train
+saya bingung mulai dari mana,bantuan,train
+bantu saya mulai menggunakan asisten,bantuan,train
+apa bedanya bertanya dan mencatat lewat chat,bantuan,train
+fitur chat apa saja yang tersedia,bantuan,train
+apakah kamu bisa membaca data keuangan saya,faq_aplikasi,train
+bagaimana cara melihat riwayat percakapan,faq_aplikasi,train
+apa yang terjadi jika batas pertanyaan habis,faq_aplikasi,train
+bagaimana cara mengaktifkan akses data asisten,faq_aplikasi,train
+bagaimana menghapus riwayat chat,faq_aplikasi,train
+apakah transaksi ikut terhapus jika chat dihapus,faq_aplikasi,train
+apakah asisten perlu koneksi internet,faq_aplikasi,train
+bagaimana menghubungi bantuan,faq_aplikasi,train
+kenapa asisten tidak bisa menampilkan data saya,faq_aplikasi,train
+di mana pengaturan asisten,faq_aplikasi,train
+berapa kali saya boleh bertanya setiap hari,faq_aplikasi,train
+apakah percakapan saya disimpan,faq_aplikasi,train
+bagaimana cara mematikan izin baca data,faq_aplikasi,train
+apakah data saya aman di asisten,faq_aplikasi,train
+kenapa pertanyaan saya dibatasi,faq_aplikasi,train
+bagaimana cara melaporkan jawaban yang salah,faq_aplikasi,train
+apakah riwayat chat bisa dipulihkan,faq_aplikasi,train
+apakah anak bisa memakai asisten,faq_aplikasi,train
+apakah chat saya bisa dilihat anggota keluarga lain,faq_aplikasi,train
+kapan batas pertanyaan harian diatur ulang,faq_aplikasi,train
+catat beli beras 150 ribu,catat_pengeluaran,train
+"tadi bayar listrik 250 ribu, masukkan ya",catat_pengeluaran,train
+saya mengeluarkan uang 50 ribu untuk makan,catat_pengeluaran,train
+tolong catat beli susu Rp35.000,catat_pengeluaran,train
+masukkan pengeluaran bensin 100rb,catat_pengeluaran,train
+barusan bayar air 75 ribu,catat_pengeluaran,train
+catat transaksi belanja sayur 45 ribu,catat_pengeluaran,train
+simpan pengeluaran obat 25rb,catat_pengeluaran,train
+aku beli buku sekolah 80 ribu,catat_pengeluaran,train
+catat pembayaran wifi 300 ribu,catat_pengeluaran,train
+tadi jajan 20 ribu,catat_pengeluaran,train
+masukkan biaya transportasi 15 ribu,catat_pengeluaran,train
+tolong rekam pengeluaran untuk makan siang 30rb,catat_pengeluaran,train
+saya baru bayar SPP 500 ribu,catat_pengeluaran,train
+catat pembelian sabun 18 ribu,catat_pengeluaran,train
+masukkan transaksi parkir Rp5.000,catat_pengeluaran,train
+aku habis belanja kebutuhan rumah 225 ribu,catat_pengeluaran,train
+catat pengeluaran kesehatan 120rb,catat_pengeluaran,train
+tolong simpan pembayaran les 200 ribu,catat_pengeluaran,train
+pengeluaran baru: beli telur 28 ribu,catat_pengeluaran,train
+"bayar cicilan motor 800 ribu, catat",catat_pengeluaran,train
+barusan beli pulsa 50 ribu,catat_pengeluaran,train
+catat uang makan siang 25rb,catat_pengeluaran,train
+tadi nongkrong 60 ribu simpan ya,catat_pengeluaran,train
+catat gaji bulan ini 5 juta,catat_pemasukan,train
+saya menerima bonus 500 ribu,catat_pemasukan,train
+masukkan pemasukan hasil jualan 250rb,catat_pemasukan,train
+"tadi dapat transfer 1 juta, catat",catat_pemasukan,train
+catat uang lembur 300 ribu,catat_pemasukan,train
+saya menerima honor proyek Rp750.000,catat_pemasukan,train
+masukkan pendapatan usaha 2 juta,catat_pemasukan,train
+catat kiriman orang tua 400 ribu,catat_pemasukan,train
+barusan menerima komisi 150rb,catat_pemasukan,train
+"tolong simpan pemasukan gaji 4,5 juta",catat_pemasukan,train
+"uang hadiah 100 ribu, catat sebagai pemasukan",catat_pemasukan,train
+catat pemasukan dari pekerjaan sampingan 600 ribu,catat_pemasukan,train
+saya baru menerima THR 3 juta,catat_pemasukan,train
+catat uang sewa dari penyewa 1 juta,catat_pemasukan,train
+catat hasil panen 850 ribu,catat_pemasukan,train
+tambah pemasukan bonus kerja 250rb,catat_pemasukan,train
+"gaji sudah masuk 6 juta, catat",catat_pemasukan,train
+saya dapat uang tambahan 75 ribu,catat_pemasukan,train
+simpan pemasukan penjualan 125 ribu,catat_pemasukan,train
+catat transfer masuk Rp2.350.000,catat_pemasukan,train
+catat uang transfer masuk 350 ribu,catat_pemasukan,train
+masukkan uang masuk dari transfer 350rb,catat_pemasukan,train
+"terima pembayaran dari klien 3 juta, catat",catat_pemasukan,train
+"catat bayaran freelance 1,2 juta",catat_pemasukan,train
+hari ini dapat uang saku 100 ribu,catat_pemasukan,train
+berapa pengeluaran keluarga bulan ini,cek_pengeluaran,train
+lihat total pengeluaran minggu ini,cek_pengeluaran,train
+berapa uang yang keluar hari ini,cek_pengeluaran,train
+tampilkan riwayat pengeluaran bulan lalu,cek_pengeluaran,train
+pengeluaran untuk makanan bulan ini berapa,cek_pengeluaran,train
+berapa biaya pendidikan bulan ini,cek_pengeluaran,train
+lihat pengeluaran kategori transportasi,cek_pengeluaran,train
+apa pengeluaran terbesar bulan ini,cek_pengeluaran,train
+berapa total belanja keluarga minggu ini,cek_pengeluaran,train
+rekap transaksi pengeluaran hari ini,cek_pengeluaran,train
+berapa yang sudah kami keluarkan untuk listrik,cek_pengeluaran,train
+tampilkan pengeluaran kesehatan bulan ini,cek_pengeluaran,train
+cek pengeluaran rumah tangga,cek_pengeluaran,train
+berapa pengeluaran saya kemarin,cek_pengeluaran,train
+lihat transaksi bulan ini,cek_pengeluaran,train
+berapa uang keluar untuk kebutuhan pokok,cek_pengeluaran,train
+rekap pengeluaran keluarga,cek_pengeluaran,train
+berapa biaya jajan anak bulan ini,cek_pengeluaran,train
+tampilkan riwayat belanja,cek_pengeluaran,train
+berapa total uang keluar,cek_pengeluaran,train
+lihat riwayat pengeluaran,cek_pengeluaran,train
+berapa total pengeluaran bulan ini,cek_pengeluaran,train
+berapa pengeluaran saya bulan ini,cek_pengeluaran,train
+tampilkan transaksi pengeluaran bulan ini,cek_pengeluaran,train
+apa pengeluaran terbesar saya,cek_pengeluaran,train
+lihat total pengeluaran saya,cek_pengeluaran,train
+berapa sisa anggaran belanja,cek_anggaran,train
+apakah anggaran makanan masih cukup,cek_anggaran,train
+cek batas pengeluaran kategori pendidikan,cek_anggaran,train
+budget transportasi sudah terpakai berapa,cek_anggaran,train
+apakah pengeluaran sudah melebihi anggaran,cek_anggaran,train
+berapa sisa budget tagihan bulan ini,cek_anggaran,train
+kenapa batas belanja cepat habis,cek_anggaran,train
+kategori apa yang hampir melewati batas,cek_anggaran,train
+apakah anggaran keluarga masih aman,cek_anggaran,train
+berapa persen anggaran yang sudah digunakan,cek_anggaran,train
+lihat penggunaan anggaran makanan,cek_anggaran,train
+cek limit kesehatan,cek_anggaran,train
+apakah budget listrik masih tersedia,cek_anggaran,train
+anggaran kebutuhan pokok tersisa berapa,cek_anggaran,train
+berapa sisa jatah belanja bulan ini,cek_anggaran,train
+apakah pengeluaran transportasi sudah over budget,cek_anggaran,train
+kategori mana yang paling boros,cek_anggaran,train
+berapa batas anggaran bulanan saya,cek_anggaran,train
+tampilkan status anggaran keluarga,cek_anggaran,train
+pengeluaran mana yang membuat anggaran cepat habis,cek_anggaran,train
+limit belanja hampir habis,cek_anggaran,train
+cek apakah batas belanja sudah dekat,cek_anggaran,train
+bagaimana cara menghemat pengeluaran keluarga,tips_hemat,train
+beri tips mengurangi belanja bulanan,tips_hemat,train
+cara agar tagihan listrik tidak boros,tips_hemat,train
+bagaimana mengatur kebutuhan dan keinginan,tips_hemat,train
+tips hemat belanja dapur,tips_hemat,train
+bagaimana mengurangi pengeluaran yang tidak penting,tips_hemat,train
+cara menghemat uang saat harga naik,tips_hemat,train
+beri saran agar pengeluaran tidak melebihi anggaran,tips_hemat,train
+bagaimana cara hidup hemat,tips_hemat,train
+tips mengatur pengeluaran rumah tangga,tips_hemat,train
+cara mengurangi biaya transportasi,tips_hemat,train
+apa yang harus dilakukan jika pengeluaran terlalu besar,tips_hemat,train
+bagaimana menghemat biaya makan,tips_hemat,train
+beri tips belanja sesuai kebutuhan,tips_hemat,train
+cara mengendalikan pengeluaran impulsif,tips_hemat,train
+bagaimana menyusun prioritas kebutuhan keluarga,tips_hemat,train
+tips menghemat uang bulanan,tips_hemat,train
+cara mengurangi pengeluaran anak,tips_hemat,train
+bagaimana menghemat biaya pendidikan,tips_hemat,train
+saran supaya keuangan keluarga lebih teratur,tips_hemat,train
+cara mengurangi biaya rumah tangga,tips_hemat,train
+bagaimana menekan pengeluaran rumah,tips_hemat,train
+berapa saldo tabungan dana darurat,cek_tabungan_tujuan,train
+bagaimana progres dana kuliah anak,cek_tabungan_tujuan,train
+dana kuliah anak aman tidak,cek_tabungan_tujuan,train
+berapa uang yang sudah terkumpul untuk pendidikan anak,cek_tabungan_tujuan,train
+berapa kekurangan target tabungan rumah,cek_tabungan_tujuan,train
+cek progres tabungan liburan,cek_tabungan_tujuan,train
+target dana darurat sudah tercapai berapa persen,cek_tabungan_tujuan,train
+berapa tabungan untuk masa depan,cek_tabungan_tujuan,train
+kapan target pendidikan anak tercapai,cek_tabungan_tujuan,train
+berapa saldo tabungan keluarga,cek_tabungan_tujuan,train
+lihat rencana masa depan saya,cek_tabungan_tujuan,train
+berapa dana yang perlu ditabung setiap bulan,cek_tabungan_tujuan,train
+apakah target tabungan saya masih sesuai rencana,cek_tabungan_tujuan,train
+cek tabungan untuk membeli motor,cek_tabungan_tujuan,train
+berapa kekurangan dana pendidikan,cek_tabungan_tujuan,train
+bagaimana perkembangan target tabungan,cek_tabungan_tujuan,train
+berapa jumlah terkumpul untuk dana darurat,cek_tabungan_tujuan,train
+lihat target tabungan bulan ini,cek_tabungan_tujuan,train
+berapa persen target rumah sudah terkumpul,cek_tabungan_tujuan,train
+apakah tabungan pendidikan cukup,cek_tabungan_tujuan,train
+apakah kebutuhan keluarga bulan ini terpenuhi,cek_kondisi_kebutuhan,train
+bagaimana kondisi keuangan keluarga saat ini,cek_kondisi_kebutuhan,train
+apakah pemasukan cukup untuk kebutuhan pokok,cek_kondisi_kebutuhan,train
+cek kondisi kebutuhan rumah tangga,cek_kondisi_kebutuhan,train
+apakah keuangan keluarga masih sehat,cek_kondisi_kebutuhan,train
+bagaimana pembagian kebutuhan keluarga,cek_kondisi_kebutuhan,train
+apakah kebutuhan pendidikan sudah tercukupi,cek_kondisi_kebutuhan,train
+berapa kebutuhan pokok keluarga,cek_kondisi_kebutuhan,train
+apakah kondisi keuangan bulan ini aman,cek_kondisi_kebutuhan,train
+apakah pemasukan bisa menutup semua kebutuhan,cek_kondisi_kebutuhan,train
+bagaimana kondisi keuangan setelah membayar tagihan,cek_kondisi_kebutuhan,train
+apakah pengeluaran keluarga seimbang,cek_kondisi_kebutuhan,train
+tolong analisis kondisi keuangan keluarga,cek_kondisi_kebutuhan,train
+apakah kebutuhan bulanan sudah terpenuhi,cek_kondisi_kebutuhan,train
+berapa kebutuhan utama yang harus diprioritaskan,cek_kondisi_kebutuhan,train
+apakah ada kekurangan dana untuk kebutuhan,cek_kondisi_kebutuhan,train
+bagaimana perbandingan pemasukan dan pengeluaran,cek_kondisi_kebutuhan,train
+apakah keluarga punya sisa dana bulan ini,cek_kondisi_kebutuhan,train
+cek ringkasan kondisi keuangan,cek_kondisi_kebutuhan,train
+apakah keuangan keluarga berisiko,cek_kondisi_kebutuhan,train
+cek kesehatan keuangan keluarga,cek_kondisi_kebutuhan,train
+bagaimana kondisi keuangan rumah tangga,cek_kondisi_kebutuhan,train
+berapa sisa jatah uang saya,cek_jatah_anak,train
+jatah saya cukup sampai kapan,cek_jatah_anak,train
+berapa uang jajan yang sudah saya pakai,cek_jatah_anak,train
+berapa sisa uang jajan bulan ini,cek_jatah_anak,train
+apakah jatah bulan ini masih cukup,cek_jatah_anak,train
+berapa persen jatah saya yang sudah digunakan,cek_jatah_anak,train
+cek sisa uang jajan,cek_jatah_anak,train
+berapa uang yang tersisa dari jatah,cek_jatah_anak,train
+bagaimana penggunaan jatah saya,cek_jatah_anak,train
+apakah pengeluaran saya sudah melewati jatah,cek_jatah_anak,train
+berapa jatah yang diberikan bulan ini,cek_jatah_anak,train
+saya sudah memakai berapa dari jatah,cek_jatah_anak,train
+lihat analisis jatah anak,cek_jatah_anak,train
+berapa sisa saldo jatah saya,cek_jatah_anak,train
+apakah uang jajan saya masih aman,cek_jatah_anak,train
+tampilkan transaksi dari uang jajan,cek_jatah_anak,train
+apakah saya masih bisa membeli sesuatu dari jatah,cek_jatah_anak,train
+jatah anak saya bulan ini tersisa berapa,cek_jatah_anak,train
+berapa uang saku yang sudah dipakai,cek_jatah_anak,train
+cek jatah uang saku saya,cek_jatah_anak,train
+bagaimana cara menabung dari uang jatah,tips_menabung,train
+beri tips menabung untuk dana kuliah,tips_menabung,train
+bagaimana menyisihkan uang setiap bulan,tips_menabung,train
+cara agar target tabungan cepat tercapai,tips_menabung,train
+berapa sebaiknya saya tabung dari uang bulanan,tips_menabung,train
+tips menabung dengan pemasukan terbatas,tips_menabung,train
+bagaimana mulai menabung,tips_menabung,train
+cara konsisten menyisihkan uang,tips_menabung,train
+tips mengumpulkan dana darurat,tips_menabung,train
+bagaimana menabung untuk pendidikan anak,tips_menabung,train
+cara menabung tanpa mengganggu kebutuhan pokok,tips_menabung,train
+berapa persen uang yang sebaiknya ditabung,tips_menabung,train
+beri strategi menabung keluarga,tips_menabung,train
+bagaimana membuat target tabungan realistis,tips_menabung,train
+cara mengatur uang jajan agar bisa menabung,tips_menabung,train
+tips menabung sedikit demi sedikit,tips_menabung,train
+bagaimana menabung untuk masa depan anak,tips_menabung,train
+cara membangun dana darurat keluarga,tips_menabung,train
+saran supaya tidak memakai uang tabungan,tips_menabung,train
+bagaimana membagi uang untuk kebutuhan dan tabungan,tips_menabung,train
+cara mengumpulkan uang untuk biaya sekolah,tips_menabung,train
+tips menyisihkan uang saku untuk menabung,tips_menabung,train
+bagaimana cara menabung dari uang jajan harian,tips_menabung,train
+ya,konfirmasi,train
+ya simpan,konfirmasi,train
+iya benar,konfirmasi,train
+simpan,konfirmasi,train
+oke simpan sekarang,konfirmasi,train
+"benar, lanjutkan",konfirmasi,train
+betul simpan transaksinya,konfirmasi,train
+ya sudah sesuai,konfirmasi,train
+lanjut simpan,konfirmasi,train
+ok,konfirmasi,train
+setuju simpan,konfirmasi,train
+ya catat sekarang,konfirmasi,train
+"sudah benar, simpan",konfirmasi,train
+konfirmasi,konfirmasi,train
+iya lanjutkan,konfirmasi,train
+batal,batal,train
+tidak jadi,batal,train
+jangan disimpan,batal,train
+batalkan transaksi ini,batal,train
+tidak usah dicatat,batal,train
+cancel,batal,train
+"tidak, jangan simpan",batal,train
+batal catat,batal,train
+lupakan saja transaksi tadi,batal,train
+tidak jadi mencatat,batal,train
+hentikan pencatatan,batal,train
+tidak perlu disimpan,batal,train
+batalkan saja,batal,train
+jangan catat yang tadi,batal,train
+urungkan pencatatan,batal,train
+ubah nominalnya jadi 60 ribu,ubah_transaksi,train
+ganti kategorinya jadi transportasi,ubah_transaksi,train
+"salah nominal, seharusnya 75rb",ubah_transaksi,train
+koreksi jumlahnya menjadi 120 ribu,ubah_transaksi,train
+ubah kategori menjadi pendidikan,ubah_transaksi,train
+"bukan pengeluaran, ini pemasukan",ubah_transaksi,train
+"nominalnya salah, harusnya 2 juta",ubah_transaksi,train
+tolong ganti jumlah transaksi tadi,ubah_transaksi,train
+edit transaksi terakhir,ubah_transaksi,train
+ubah catatan terakhir jadi 30 ribu,ubah_transaksi,train
+perbaiki kategori transaksi tadi,ubah_transaksi,train
+ganti nominal menjadi Rp45.000,ubah_transaksi,train
+koreksi transaksi yang barusan,ubah_transaksi,train
+ubah tanggal transaksi jadi kemarin,ubah_transaksi,train
+maksudnya 25 ribu bukan 250 ribu,ubah_transaksi,train
+ganti jenis transaksi jadi pemasukan,ubah_transaksi,train
+edit nominal transaksi belanja kemarin,ubah_transaksi,train
+tolong betulkan jumlah yang tadi,ubah_transaksi,train
+hapus transaksi terakhir,hapus_transaksi,train
+hapus catatan belanja tadi,hapus_transaksi,train
+tolong hapus pengeluaran 50 ribu kemarin,hapus_transaksi,train
+hapus transaksi yang salah,hapus_transaksi,train
+buang catatan pemasukan tadi,hapus_transaksi,train
+hilangkan transaksi bensin kemarin,hapus_transaksi,train
+hapus data transaksi listrik,hapus_transaksi,train
+saya mau menghapus transaksi duplikat,hapus_transaksi,train
+hapus pencatatan yang barusan masuk,hapus_transaksi,train
+tolong hapus catatan pengeluaran terakhir,hapus_transaksi,train
+hapus transaksi belanja bulan lalu,hapus_transaksi,train
+hapus pemasukan bonus tadi,hapus_transaksi,train
+transaksi ganda tolong dihapus,hapus_transaksi,train
+singkirkan catatan jajan tadi,hapus_transaksi,train
+hapus satu transaksi dari daftar,hapus_transaksi,train
+bersihkan catatan transaksi yang salah catat,hapus_transaksi,train
+hapus catatan SPP bulan ini,hapus_transaksi,train
+siapa presiden pertama indonesia,di_luar_topik,train
+berapa hasil pertandingan sepak bola tadi malam,di_luar_topik,train
+putarkan lagu untuk saya,di_luar_topik,train
+bagaimana cuaca hari ini,di_luar_topik,train
+buatkan puisi tentang persahabatan,di_luar_topik,train
+jelaskan rumus matematika,di_luar_topik,train
+rekomendasikan film komedi,di_luar_topik,train
+apa ibu kota jepang,di_luar_topik,train
+ceritakan lelucon,di_luar_topik,train
+siapa penemu telepon,di_luar_topik,train
+buatkan kode permainan sederhana,di_luar_topik,train
+apa berita politik terbaru,di_luar_topik,train
+bagaimana cara memasak nasi goreng,di_luar_topik,train
+berapa jam sekarang,di_luar_topik,train
+terjemahkan kalimat ini ke bahasa inggris,di_luar_topik,train
+siapa juara liga tahun ini,di_luar_topik,train
+jelaskan sejarah indonesia,di_luar_topik,train
+buatkan jadwal olahraga,di_luar_topik,train
+apa rekomendasi tempat wisata,di_luar_topik,train
+bantu mengerjakan soal fisika,di_luar_topik,train
+cara membuat kopi susu,di_luar_topik,train
+resep minuman kopi,di_luar_topik,train
+bagaimana cara investasi saham,di_luar_topik,train
+apa itu kripto,di_luar_topik,train
+rekomendasi pinjaman online,di_luar_topik,train
+cara menghitung pajak penghasilan,di_luar_topik,train
+saham apa yang bagus dibeli,di_luar_topik,train
+bagaimana cara bermain forex,di_luar_topik,train
+bagaimana cara mengajukan kredit ke bank,di_luar_topik,train
+cara membuka rekening bank baru,di_luar_topik,train
+berapa kurs dolar hari ini,di_luar_topik,train
+halo asisten,sapaan,test
+"hai, selamat pagi",sapaan,test
+selamat malam finfamily,sapaan,test
+"permisi, boleh tanya?",sapaan,test
+assalamualaikum kak,sapaan,test
+"hai, apa kabar",sapaan,test
+"halo, lagi sibuk tidak",sapaan,test
+pagi finfamily,sapaan,test
+hai aku datang lagi,sapaan,test
+selamat siang asisten,sapaan,test
+kamu bisa apa saja,bantuan,test
+jelaskan fitur chat ini,bantuan,test
+apa yang bisa saya tanyakan di sini,bantuan,test
+bagaimana cara memakai asisten,bantuan,test
+contoh perintah untuk mencatat pengeluaran,bantuan,test
+asisten ini gunanya apa,bantuan,test
+bisa kasih panduan singkat,bantuan,test
+tolong ajari saya memakai chat ini,bantuan,test
+topik apa yang didukung asisten,bantuan,test
+apakah saya bisa mencatat lewat chat,bantuan,test
+bagaimana cara menghapus chat,faq_aplikasi,test
+apakah asisten butuh sinyal internet,faq_aplikasi,test
+"jatah pertanyaan saya habis, bagaimana",faq_aplikasi,test
+cara mengizinkan asisten membaca data,faq_aplikasi,test
+apakah riwayat chat tersimpan,faq_aplikasi,test
+kalau chat dihapus apakah transaksi hilang,faq_aplikasi,test
+bagaimana menghubungi tim dukungan,faq_aplikasi,test
+kenapa asisten bilang izin data nonaktif,faq_aplikasi,test
+di menu mana pengaturan asisten,faq_aplikasi,test
+apakah anggota keluarga lain bisa membaca chat saya,faq_aplikasi,test
+catat bayar pdam 90 ribu,catat_pengeluaran,test
+"tadi beli gorengan 12rb, simpan",catat_pengeluaran,test
+masukkan pengeluaran servis motor 350 ribu,catat_pengeluaran,test
+aku baru bayar iuran sekolah 250 ribu,catat_pengeluaran,test
+tolong catat beli sayur dan tahu 38 ribu,catat_pengeluaran,test
+barusan isi bensin Rp50.000,catat_pengeluaran,test
+"catat belanja bulanan 1,2 juta",catat_pengeluaran,test
+bayar tagihan internet 320rb tadi pagi,catat_pengeluaran,test
+simpan pengeluaran beli vitamin 85 ribu,catat_pengeluaran,test
+aku habis beli minyak goreng 32 ribu,catat_pengeluaran,test
+"catat gaji masuk 5,5 juta",catat_pemasukan,test
+tadi terima uang lembur 400 ribu,catat_pemasukan,test
+masukkan pemasukan dari jualan online 750rb,catat_pemasukan,test
+saya dapat bonus tahunan 2 juta,catat_pemasukan,test
+catat transfer dari kakak 500 ribu,catat_pemasukan,test
+barusan menerima honor mengajar Rp600.000,catat_pemasukan,test
+simpan pendapatan warung hari ini 450 ribu,catat_pemasukan,test
+catat uang hadiah lomba 300 ribu,catat_pemasukan,test
+"hasil kebun terjual 1,5 juta, catat",catat_pemasukan,test
+masukkan uang jasa desain 1 juta,catat_pemasukan,test
+total uang keluar minggu ini berapa,cek_pengeluaran,test
+tampilkan pengeluaran bulan lalu,cek_pengeluaran,test
+berapa biaya transportasi bulan ini,cek_pengeluaran,test
+rekap pengeluaran hari ini,cek_pengeluaran,test
+apa yang paling banyak menghabiskan uang bulan ini,cek_pengeluaran,test
+berapa yang kami keluarkan untuk makan minggu ini,cek_pengeluaran,test
+lihat daftar pengeluaran kemarin,cek_pengeluaran,test
+pengeluaran terbesar kami apa,cek_pengeluaran,test
+berapa uang keluar buat pendidikan,cek_pengeluaran,test
+cek transaksi pengeluaran terbaru,cek_pengeluaran,test
+sisa budget makanan berapa,cek_anggaran,test
+apakah anggaran transportasi masih cukup,cek_anggaran,test
+kategori mana yang sudah melewati batas,cek_anggaran,test
+berapa persen anggaran bulan ini terpakai,cek_anggaran,test
+limit listrik tersisa berapa,cek_anggaran,test
+apakah ada anggaran yang hampir habis,cek_anggaran,test
+cek status budget kesehatan,cek_anggaran,test
+anggaran belanja sudah habis belum,cek_anggaran,test
+kenapa budget cepat habis,cek_anggaran,test
+tunjukkan penggunaan anggaran per kategori,cek_anggaran,test
+bagaimana mengurangi tagihan listrik,tips_hemat,test
+saran menghemat belanja bulanan,tips_hemat,test
+cara menekan pengeluaran yang tidak perlu,tips_hemat,test
+tips belanja hemat di pasar,tips_hemat,test
+gimana caranya biar tidak boros,tips_hemat,test
+beri ide menghemat biaya transportasi,tips_hemat,test
+bagaimana cara berhemat saat harga naik,tips_hemat,test
+cara mengatur belanja dapur supaya murah,tips_hemat,test
+saran mengurangi jajan keluarga,tips_hemat,test
+bagaimana menyusun prioritas pengeluaran,tips_hemat,test
+progres dana darurat saya berapa persen,cek_tabungan_tujuan,test
+berapa tabungan rumah yang sudah terkumpul,cek_tabungan_tujuan,test
+target dana pendidikan anak tercapai kapan,cek_tabungan_tujuan,test
+lihat rencana masa depan,cek_tabungan_tujuan,test
+berapa kekurangan tabungan motor,cek_tabungan_tujuan,test
+apakah tabungan liburan sesuai target,cek_tabungan_tujuan,test
+berapa yang harus ditabung per bulan untuk kuliah,cek_tabungan_tujuan,test
+cek saldo tabungan tujuan,cek_tabungan_tujuan,test
+dana kuliah anak sudah terkumpul berapa,cek_tabungan_tujuan,test
+tampilkan semua target tabungan,cek_tabungan_tujuan,test
+apakah pemasukan bulan ini cukup untuk semua kebutuhan,cek_kondisi_kebutuhan,test
+bagaimana kondisi keuangan keluarga kami,cek_kondisi_kebutuhan,test
+apakah kebutuhan pokok sudah terpenuhi,cek_kondisi_kebutuhan,test
+ada kekurangan dana bulan ini tidak,cek_kondisi_kebutuhan,test
+analisis keuangan keluarga bulan ini,cek_kondisi_kebutuhan,test
+apakah keuangan kami sehat,cek_kondisi_kebutuhan,test
+sisa uang bulan ini berapa setelah semua kebutuhan,cek_kondisi_kebutuhan,test
+bandingkan pemasukan dan pengeluaran kami,cek_kondisi_kebutuhan,test
+apakah keuangan rumah tangga kami berisiko,cek_kondisi_kebutuhan,test
+cek ringkasan kebutuhan keluarga,cek_kondisi_kebutuhan,test
+uang jajanku tinggal berapa,cek_jatah_anak,test
+jatah bulan ini sudah kepakai berapa,cek_jatah_anak,test
+"aku boleh beli lagi tidak, jatahnya masih ada",cek_jatah_anak,test
+tolong lihat sisa uang saku,cek_jatah_anak,test
+jatahku bulan ini habis kapan,cek_jatah_anak,test
+berapa persen uang jajan terpakai,cek_jatah_anak,test
+apakah aku sudah melewati jatah,cek_jatah_anak,test
+sisa jatah mingguan saya berapa,cek_jatah_anak,test
+tampilkan penggunaan uang jajan saya,cek_jatah_anak,test
+berapa uang saku yang diberikan ayah,cek_jatah_anak,test
+bagaimana menyisihkan uang saku,tips_menabung,test
+cara disiplin menabung tiap bulan,tips_menabung,test
+berapa persen gaji sebaiknya ditabung,tips_menabung,test
+tips menabung untuk dana darurat,tips_menabung,test
+bagaimana mulai menabung dari nol,tips_menabung,test
+cara mengumpulkan dana kuliah anak,tips_menabung,test
+saran agar tabungan tidak terpakai,tips_menabung,test
+strategi menabung untuk beli rumah,tips_menabung,test
+cara menabung dengan penghasilan kecil,tips_menabung,test
+bagaimana agar uang saku bisa disisihkan buat tabungan,tips_menabung,test
+"ya, simpan",konfirmasi,test
+iya betul,konfirmasi,test
+oke lanjutkan,konfirmasi,test
+sudah benar,konfirmasi,test
+simpan saja,konfirmasi,test
+ya sesuai,konfirmasi,test
+setuju,konfirmasi,test
+lanjut,konfirmasi,test
+"benar semua, simpan",konfirmasi,test
+iya catat,konfirmasi,test
+batal saja,batal,test
+jangan jadi,batal,test
+tidak usah disimpan,batal,test
+cancel transaksi,batal,test
+batalkan pencatatan,batal,test
+tidak jadi catat,batal,test
+lupakan yang tadi,batal,test
+jangan simpan transaksi itu,batal,test
+"tidak, batalkan",batal,test
+hentikan saja,batal,test
+ubah nominal jadi 90 ribu,ubah_transaksi,test
+ganti kategori ke kesehatan,ubah_transaksi,test
+harusnya 40rb bukan 400rb,ubah_transaksi,test
+koreksi jumlah transaksi terakhir,ubah_transaksi,test
+ini bukan pengeluaran tapi pemasukan,ubah_transaksi,test
+edit catatan yang tadi,ubah_transaksi,test
+perbaiki nominalnya,ubah_transaksi,test
+tolong ubah kategorinya,ubah_transaksi,test
+ganti tanggalnya jadi kemarin,ubah_transaksi,test
+"nominalnya keliru, tolong dikoreksi",ubah_transaksi,test
+hapus catatan yang tadi,hapus_transaksi,test
+tolong hapus transaksi kemarin,hapus_transaksi,test
+buang transaksi terakhir,hapus_transaksi,test
+hapus pengeluaran listrik bulan lalu,hapus_transaksi,test
+"transaksi dobel, hapus satu",hapus_transaksi,test
+hapus catatan pemasukan terakhir,hapus_transaksi,test
+saya ingin menghapus transaksi,hapus_transaksi,test
+hilangkan catatan belanja tadi,hapus_transaksi,test
+tolong hapus entri yang keliru,hapus_transaksi,test
+hapus catatan parkir hari ini,hapus_transaksi,test
+buatkan pantun lucu,di_luar_topik,test
+siapa presiden sekarang,di_luar_topik,test
+bagaimana cara membuat kopi,di_luar_topik,test
+ceritakan dongeng pengantar tidur,di_luar_topik,test
+apa skor pertandingan semalam,di_luar_topik,test
+rekomendasi lagu santai,di_luar_topik,test
+saham mana yang sedang naik,di_luar_topik,test
+cara investasi emas untuk pemula,di_luar_topik,test
+berapa kurs dolar sekarang,di_luar_topik,test
+cara mengajukan pinjaman online,di_luar_topik,test
+asdfgh,tidak_dikenal,test
+qwerty,tidak_dikenal,test
+hmm,tidak_dikenal,test
+zzz,tidak_dikenal,test
+lalala,tidak_dikenal,test
+tes tes,tidak_dikenal,test
+p,tidak_dikenal,test
+...,tidak_dikenal,test
+bgsfd,tidak_dikenal,dev
+kkkk,tidak_dikenal,dev
+uhuy,tidak_dikenal,dev
+woi,tidak_dikenal,dev
+mmm,tidak_dikenal,dev
+asdasd 123,tidak_dikenal,dev
+xcvbn,tidak_dikenal,dev
+hehe,tidak_dikenal,dev
+apa itu finfamily,tentang_finfamily,train
+apa itu fin family,tentang_finfamily,train
+finfamily itu apa sih,tentang_finfamily,train
+fin family itu aplikasi apa,tentang_finfamily,train
+jelaskan tentang finfamily,tentang_finfamily,train
+ceritakan soal fin family,tentang_finfamily,train
+aplikasi ini tentang apa,tentang_finfamily,train
+finfamily aplikasi buat apa,tentang_finfamily,train
+apa tujuan finfamily dibuat,tentang_finfamily,train
+kenapa finfamily dibuat,tentang_finfamily,train
+siapa yang membuat finfamily,tentang_finfamily,train
+siapa tim di balik fin family,tentang_finfamily,train
+finfamily itu proyek apa,tentang_finfamily,train
+kenalin dong apa itu finfamily,tentang_finfamily,train
+apa manfaat finfamily buat keluarga,tentang_finfamily,train
+kenapa harus pakai finfamily,tentang_finfamily,train
+apa kelebihan aplikasi finfamily,tentang_finfamily,train
+finfamily cocok untuk siapa,tentang_finfamily,train
+masalah apa yang diselesaikan finfamily,tentang_finfamily,train
+info tentang aplikasi finfamily dong,tentang_finfamily,train
+"min, finfamily tuh apaan",tentang_finfamily,train
+apakah finfamily aplikasi keuangan keluarga,tentang_finfamily,train
+gambaran singkat soal finfamily,tentang_finfamily,train
+saya mau tahu lebih jauh tentang fin family,tentang_finfamily,train
+fin family gunanya apa,tentang_finfamily,train
+boleh dijelaskan finfamily itu apa,tentang_finfamily,test
+apaan sih fin family,tentang_finfamily,test
+finfamily dibuat oleh siapa,tentang_finfamily,test
+apa keuntungan memakai finfamily,tentang_finfamily,test
+aplikasi finfamily fungsinya apa,tentang_finfamily,test
+latar belakang finfamily apa,tentang_finfamily,test
+tolong kenalkan aplikasi ini,tentang_finfamily,test
+siapa developer fin family,tentang_finfamily,test
+fin family buat siapa aja,tentang_finfamily,test
+profil singkat finfamily,tentang_finfamily,test
+apa saja fitur finfamily,fitur_finfamily,train
+fitur fin family apa aja,fitur_finfamily,train
+finfamily punya fitur apa,fitur_finfamily,train
+aplikasi finfamily bisa ngapain aja,fitur_finfamily,train
+sebutkan fitur utama aplikasinya,fitur_finfamily,train
+fitur unggulan finfamily apa,fitur_finfamily,train
+apa itu batas belanja,fitur_finfamily,train
+apa arti status aman waspada dan merah,fitur_finfamily,train
+apa maksud status melebihi,fitur_finfamily,train
+apa itu plan masa depan,fitur_finfamily,train
+apa itu pemasukan tambahan di finfamily,fitur_finfamily,train
+apa itu fitur hasil dan analisis,fitur_finfamily,train
+apa bedanya primer sekunder dan tersier,fitur_finfamily,train
+pengeluaran tersier itu maksudnya apa,fitur_finfamily,train
+apakah finfamily ada pengingat,fitur_finfamily,train
+bisa lihat grafik pengeluaran di finfamily tidak,fitur_finfamily,train
+apakah ada fitur tabungan dana darurat,fitur_finfamily,train
+finfamily bisa buat rencana pensiun atau liburan,fitur_finfamily,train
+ada fitur catat transaksi tidak di aplikasinya,fitur_finfamily,train
+jelaskan fitur batas belanja,fitur_finfamily,train
+layar apa saja yang ada di aplikasi,fitur_finfamily,train
+menu utama finfamily apa saja,fitur_finfamily,train
+bonus dan freelance diatur di fitur apa,fitur_finfamily,train
+kategori pengeluaran di finfamily apa saja,fitur_finfamily,train
+jelasin fitur-fitur fin family dong,fitur_finfamily,train
+finfamily ada fitur apa saja,fitur_finfamily,test
+apa yang ditawarkan aplikasi finfamily,fitur_finfamily,test
+maksud status waspada itu apa,fitur_finfamily,test
+plan masa depan gunanya apa,fitur_finfamily,test
+kategori primer itu apa,fitur_finfamily,test
+apakah aplikasinya punya analisis pengeluaran,fitur_finfamily,test
+fungsi fitur pemasukan tambahan apa,fitur_finfamily,test
+ada pengingat batas belanja gak,fitur_finfamily,test
+fitur andalan fin family apa,fitur_finfamily,test
+jelaskan menu plan di aplikasi,fitur_finfamily,test
+bagaimana cara daftar finfamily,cara_mulai,train
+cara daftar fin family gimana,cara_mulai,train
+gimana cara bikin akun finfamily,cara_mulai,train
+saya mau registrasi akun,cara_mulai,train
+cara buat akun baru,cara_mulai,train
+langkah memakai finfamily apa saja,cara_mulai,train
+bagaimana mulai pakai aplikasi finfamily,cara_mulai,train
+setelah daftar ngapain lagi,cara_mulai,train
+cara isi pengaturan keuangan pertama kali,cara_mulai,train
+apa yang harus disiapkan setelah punya akun,cara_mulai,train
+tutorial awal pakai fin family,cara_mulai,train
+cara kerja aplikasi finfamily gimana,cara_mulai,train
+pengguna baru harus mulai dari mana di aplikasinya,cara_mulai,train
+cara atur pemasukan saat pertama daftar,cara_mulai,train
+cara mengatur batas belanja pertama kali,cara_mulai,train
+apakah harus daftar akun dulu,cara_mulai,train
+langkah pendaftaran finfamily,cara_mulai,train
+mau gabung finfamily caranya gimana,cara_mulai,train
+panduan memulai finfamily,cara_mulai,train
+ada berapa langkah untuk mulai,cara_mulai,train
+apakah wajib undang keluarga saat mendaftar,cara_mulai,train
+bisa daftar sendiri tanpa keluarga,cara_mulai,train
+finfamily bisa dipakai sendiri tidak,cara_mulai,train
+saya masih lajang apa bisa pakai finfamily,cara_mulai,train
+urutan setup awal aplikasinya apa,cara_mulai,train
+gimana daftarnya,cara_mulai,test
+cara registrasi fin family,cara_mulai,test
+habis bikin akun terus apa,cara_mulai,test
+langkah awal menggunakan aplikasi finfamily,cara_mulai,test
+bisakah finfamily dipakai perorangan,cara_mulai,test
+mau buat akun finfamily nih,cara_mulai,test
+cara setup pertama kali gimana,cara_mulai,test
+alur memakai fin family seperti apa,cara_mulai,test
+wajib punya keluarga buat pakai aplikasinya gak,cara_mulai,test
+petunjuk memulai untuk pengguna baru,cara_mulai,test
+apa itu ruang keluarga,ruang_keluarga,train
+bagaimana cara mengundang pasangan,ruang_keluarga,train
+cara undang anak ke finfamily,ruang_keluarga,train
+gimana cara invite anggota keluarga,ruang_keluarga,train
+di mana saya dapat kode undangan,ruang_keluarga,train
+cara gabung pakai kode undangan,ruang_keluarga,train
+apa saja peran di finfamily,ruang_keluarga,train
+apa tugas kepala keluarga di aplikasi,ruang_keluarga,train
+apa hak akses pasangan,ruang_keluarga,train
+anak bisa lihat apa saja,ruang_keluarga,train
+apakah anak bisa melihat keuangan orang tua,ruang_keluarga,train
+siapa yang bisa mengatur jatah bulanan,ruang_keluarga,train
+bagaimana cara mengatur jatah anak,ruang_keluarga,train
+apakah pasangan bisa mencatat transaksi,ruang_keluarga,train
+apakah pasangan bisa melihat laporan,ruang_keluarga,train
+siapa yang boleh mengundang anggota,ruang_keluarga,train
+bedanya akun kepala keluarga dan anak,ruang_keluarga,train
+tambah anggota keluarga gimana caranya,ruang_keluarga,train
+"istri saya mau ikut pakai, caranya gimana",ruang_keluarga,train
+suami bisa gabung di akun keluarga tidak,ruang_keluarga,train
+apakah anak bisa mengubah jatahnya sendiri,ruang_keluarga,train
+cara membuat ruang keluarga,ruang_keluarga,train
+kode undangan itu buat apa,ruang_keluarga,train
+akses tiap anggota keluarga bagaimana,ruang_keluarga,train
+apakah keluarga bisa mengelola uang bersama di fin family,ruang_keluarga,train
+fungsi ruang keluarga apa,ruang_keluarga,test
+cara mengajak istri ke finfamily,ruang_keluarga,test
+kode undangannya dapat dari mana,ruang_keluarga,test
+peran anak di aplikasi apa,ruang_keluarga,test
+apa bedanya kepala keluarga dengan pasangan,ruang_keluarga,test
+gimana kasih jatah bulanan ke anak,ruang_keluarga,test
+"anak saya mau join, gimana caranya",ruang_keluarga,test
+apakah pasangan boleh atur plan,ruang_keluarga,test
+siapa yang punya akses penuh,ruang_keluarga,test
+cara menambahkan anggota ke ruang keluarga,ruang_keluarga,test
+apakah finfamily gratis,unduh_biaya,train
+fin family bayar gak,unduh_biaya,train
+berapa harga aplikasi finfamily,unduh_biaya,train
+ada biaya langganan tidak,unduh_biaya,train
+apakah ada versi premium,unduh_biaya,train
+pakai finfamily harus bayar berapa,unduh_biaya,train
+biaya daftar finfamily berapa,unduh_biaya,train
+apakah semua fiturnya gratis,unduh_biaya,train
+di mana download finfamily,unduh_biaya,train
+cara unduh aplikasi fin family,unduh_biaya,train
+link download aplikasinya mana,unduh_biaya,train
+apakah finfamily sudah ada di play store,unduh_biaya,train
+kapan finfamily rilis di google play,unduh_biaya,train
+kapan aplikasinya bisa diunduh,unduh_biaya,train
+finfamily tersedia untuk iphone tidak,unduh_biaya,train
+bisa dipakai di ios gak,unduh_biaya,train
+apakah ada di app store,unduh_biaya,train
+apakah ada versi android,unduh_biaya,train
+mau install finfamily,unduh_biaya,train
+aplikasinya sudah bisa dipakai belum,unduh_biaya,train
+finfamily kapan launching,unduh_biaya,train
+ada apk finfamily tidak,unduh_biaya,train
+tombol unduh aplikasi kok tidak bisa,unduh_biaya,train
+apakah finfamily bisa dipakai lewat laptop,unduh_biaya,train
+gratis atau berbayar aplikasinya,unduh_biaya,train
+finfamily itu gratis gak sih,unduh_biaya,test
+harga langganan fin family berapa,unduh_biaya,test
+download aplikasinya di mana,unduh_biaya,test
+udah rilis belum aplikasinya,unduh_biaya,test
+ada di playstore gak,unduh_biaya,test
+buat pengguna iphone tersedia gak,unduh_biaya,test
+perlu bayar untuk pakai aplikasinya,unduh_biaya,test
+kapan bisa install fin family,unduh_biaya,test
+minta link unduh finfamily,unduh_biaya,test
+apakah ada biaya tersembunyi,unduh_biaya,test
+bagaimana cara menghapus akun,hapus_akun,train
+cara hapus akun finfamily,hapus_akun,train
+saya mau menghapus akun saya,hapus_akun,train
+gimana cara delete akun,hapus_akun,train
+tutup akun saya dong,hapus_akun,train
+mau berhenti pakai finfamily dan hapus akun,hapus_akun,train
+di mana menu hapus akun,hapus_akun,train
+hapus akun fin family caranya gimana,hapus_akun,train
+berapa lama proses penghapusan akun,hapus_akun,train
+apakah data saya ikut terhapus kalau akun dihapus,hapus_akun,train
+ajukan penghapusan akun,hapus_akun,train
+saya ingin akun saya dihapus permanen,hapus_akun,train
+cara nonaktifkan akun finfamily,hapus_akun,train
+apa syarat menghapus akun,hapus_akun,train
+apakah hapus akun perlu verifikasi,hapus_akun,train
+email apa yang dipakai untuk hapus akun,hapus_akun,train
+minta hapus data akun saya,hapus_akun,train
+unregister dari finfamily,hapus_akun,train
+apakah akun yang dihapus bisa dikembalikan,hapus_akun,train
+bisa hapus akun lewat website tidak,hapus_akun,train
+langkah penghapusan akun apa saja,hapus_akun,train
+hapuskan akun finfamily milik saya,hapus_akun,train
+saya tidak mau punya akun ini lagi,hapus_akun,train
+cara menghilangkan akun dan datanya,hapus_akun,train
+delete account finfamily,hapus_akun,train
+cara menutup akun finfamily,hapus_akun,test
+akun saya mau dihapus,hapus_akun,test
+hapus akunnya lewat mana,hapus_akun,test
+proses hapus akun berapa hari,hapus_akun,test
+gimana kalau mau delete account,hapus_akun,test
+kalau akun dihapus datanya hilang gak,hapus_akun,test
+mau ajukan hapus akun,hapus_akun,test
+cara berhenti dan menghapus akun fin family,hapus_akun,test
+perlu verifikasi apa untuk hapus akun,hapus_akun,test
+tolong bantu hapus akun saya,hapus_akun,test

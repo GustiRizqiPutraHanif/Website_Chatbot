@@ -1,0 +1,34 @@
+Data latih: 510, data uji: 238, ambang: 0.619
+Akurasi cara lama : 0.7227
+Akurasi model baru: 0.6597
+
+                       precision    recall  f1-score   support
+
+              bantuan       1.00      0.60      0.75        10
+                batal       1.00      0.90      0.95        10
+           cara_mulai       1.00      0.30      0.46        10
+      catat_pemasukan       1.00      0.90      0.95        10
+    catat_pengeluaran       1.00      0.40      0.57        10
+         cek_anggaran       1.00      0.70      0.82        10
+       cek_jatah_anak       1.00      0.60      0.75        10
+cek_kondisi_kebutuhan       1.00      0.70      0.82        10
+      cek_pengeluaran       1.00      0.60      0.75        10
+  cek_tabungan_tujuan       1.00      0.50      0.67        10
+        di_luar_topik       1.00      0.60      0.75        10
+         faq_aplikasi       1.00      0.80      0.89        10
+      fitur_finfamily       1.00      0.40      0.57        10
+           hapus_akun       1.00      0.90      0.95        10
+      hapus_transaksi       1.00      0.90      0.95        10
+           konfirmasi       1.00      0.90      0.95        10
+       ruang_keluarga       1.00      0.60      0.75        10
+               sapaan       1.00      0.70      0.82        10
+    tentang_finfamily       0.80      0.40      0.53        10
+        tidak_dikenal       0.09      1.00      0.17         8
+           tips_hemat       1.00      0.80      0.89        10
+        tips_menabung       1.00      0.60      0.75        10
+       ubah_transaksi       1.00      0.40      0.57        10
+          unduh_biaya       1.00      0.70      0.82        10
+
+             accuracy                           0.66       238
+            macro avg       0.95      0.66      0.74       238
+         weighted avg       0.96      0.66      0.75       238
